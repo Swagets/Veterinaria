@@ -33,11 +33,11 @@ export const Forbidden = () => {
 
       {/* NUEVO: Regresar al Dashboard */}
       <Link
-        to="/dashboard"
+        to="/dashboard/Admin"
         className="mt-8 bg-slate-800 text-white
                    px-6 py-3 rounded-lg hover:bg-slate-700"
       >
-        Regresar al Dashboard
+        Probar ADMINISTRACION
       </Link>
 
     </div>

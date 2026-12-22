@@ -12,8 +12,9 @@ const RoleRoute = ({ rolesPermitidos }) => {
   if (!rolesPermitidos.includes(usuario.rol)) {
     return <Navigate to="/forbidden" replace />;
   }
-
-  return <Outlet />;
 };
+  console.log("autenticado", autenticado);
+  console.log("usuario", usuario);
+  console.log("rolesPermitidos", rolesPermitidos);
 
 export default RoleRoute;
